@@ -11,3 +11,7 @@ I say all this as a way of pointing out that I am out of practice with meditatin
 
 Where to begin on an impenetrable illusion? Hows this: the illusion of a single point of view of consciousness located in four dimensions (3 space + 1 time). Psychedelics are the only technology I am aware of that can help to overcome this illusion. 
 
+Making
+
+I enjoyed the process of learning how to setup the coding environment in VSCode. I especially liked being able to open p5 files in the browser without the p5 interface. I am excited to continue exploring that. The copilot feature is also much better than chatGPT copying back and forth because we can keep track of changes in the lines of code. Love that. Overall there's a bit of a learning curve... took some time learning where buttons etc are. Biggest thing I couldnt quite figure out was how to organize code on Github, how to push it back to a repository from VSCode. I don't know how to push it and show it.
+
