@@ -1,0 +1,21 @@
+For the purpose of having a pleasant experience of reality, I am more interested in reducing and simplifying my perception of it rather than peeling back the layers. 
+
+Any rupture to the continuity of the four dimensions in which our experience resides would, I imagine, bring insanity with it. 
+
+So that's what I have to say about whether I'd want to experience more dimensions of reality with the help of technology — maybe temporarily via psychedelics but not permanantely. And I quesiton whether technology can help us to experience deeper dimensions or whether it can only simulate deeper dimensions in our four dimensions. Probably the latter. 
+
+As for whether consciousness is primary. Hmm. I am interested in the Panpsychism literature and this suggests that mental life permeates all reality... that consciousness is a more fundmental layer of reality than time and space. I'm not sure how I could know for sure whether this is true, but I choose to believe it and this belief is in fact the foundation of my spiritual beliefs. 
+
+Other than the panpsychism literature christian mystics as well as science fiction writers have entertained this notion that consciousness is a basic layer of reality, resting only above information... the fundamnental layer. 
+
+The mystic Teillhard de Chardin viewed the universe as a process of gaining complexity toward an ultimate end, point omega. All action that develops or arranges complexity is part of this creative and divine process, whether the formation of atoms into complex matter, organic matter from inorganic. Complex life from simple life. Civilization from chaos. At the level of the social, this means that altruistic and loving behavior is the divine expression of creativity in the universe. For Teillhard this process was impelled by a basic force of consciousness and love permeating all things... this was God... a fairly cosmic interpretation of God's omnipresence. 
+
+Another person to entertain this panpsychism hypothesis was Isaac Asimov in 'The Last Question.' The short story consists of a series of episodes over billions of years, showing humans building a supercomputer and asking it the question 'can entropy be reversed?' Across the episodes the supercomputer grows in scale, complexity and intelligence but at every stage responsed, not enough data to compute. Finally all the matter of the universe has been consolidated into this supercomputer, now an infinite intelligence. We are now at the end of the universe in time, all matter has consolidated into a wisp of infinite density that is this computer. It is the heat-death of the universe and with that time too has ended. But the consciousness of the infinite intelligence persists (there's the claim that consciousness is deeper than time and space). It asks itself the question one last time and responds 'let there be light' which initiates the big bang. 
+
+Asimovs claim converges with Teillhards in suggesting that God is an ultimate complexity, an end state rather than the beginning. He suggests therefore that consciousness transcends time and space, so that the perception of beginning and end... life in 4 dimensions with time moving lineraly and telologically, is in fact an illusion of the narrow window of consciousness that we glimpse reality through. 
+
+I like this idea—that we (humans) are conscious entitees peering into reality with a POV limited to four dimensions... that all our actions to build complexity migrate our species, the universe itself, toward an ultimate complexity with the full property of consciousness capable of seeing reality and creating it beyond space and time.
+
+SPeaking of 'Creating' in the Making part of this assignment I could not get the Replicate API to work!
+
+I tried to create a program that would play a game of translation telephone. i enter a statement in my native tongue, choose 1 or many languges to translate it to, then it automatically translates back to my native tongue in the end. The idea is to see just how butchered meaning and nuance is when translated across tongues... a little microcosm of the explanatory gap that we all suffer
