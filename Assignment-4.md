@@ -14,3 +14,10 @@ We arrive again at the free will question. It seems obviously true that in the o
 
 what do you think? 
 
+MAKING
+
+I tried to make a sketch using firebase and the Replicate Proxy. I wanted to use a text to image model to generate an image which would be stored in my firebase database. I wanted persistence of all new images generated kind of like Danos demo sketch. But I couldnt get it going in vanilla javascript. So I moved over to p5 (https://editor.p5js.org/ajt521/full/6l5LzMCY8) to drop some replicate proxy code in to the sketch where i had already established a connection between the drawing and my firebase realtime database. For a second I had the image gneeration working but now it wont load. So i wasnt even able to move onto pushing the images into the database or retreiving them. 
+
+Eventually once I figure this out I want to create a sketch where one person creates an image with text to image AI, then the next person describes what they see in that image, then that description produces a new image and so on and so on... so like a game of text to image image telephone with the interpretations evolving over time
+
+But first i need to get it working!!
